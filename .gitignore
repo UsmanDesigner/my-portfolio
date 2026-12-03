@@ -1,0 +1,6 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# Private files (kept locally, never published)
+*.pdf
